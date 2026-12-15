@@ -222,20 +222,10 @@ h1 em { color: var(--green); font-family: var(--serif); font-weight: 400; letter
 .fabric-row > :first-child { color: #2f3f2b; }
 .fabric-row > :last-child { padding: 2px 8px; border-radius: 20px; background: #e8eedf; color: #3f5b38; font-size: 10px; white-space: nowrap; }
 html[data-theme="dark"] .fabric-art { background: #2f2b21; color: #e5d6b4; }
-
-/* Research and ongoing work */
-.ongoing-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
-.research-feature, .skillforge-feature { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; padding: 36px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
-.ongoing-status { color: var(--orange); font-size: 14px; font-weight: 500; }
-.ongoing-grid > article > .small-label { margin-top: 6px; color: var(--muted); }
-.ongoing-grid h3 { margin-block: 18px 14px; font-size: 26px; letter-spacing: -.02em; line-height: 1.25; }
-.ongoing-grid p { color: var(--muted); font-size: 16px; line-height: 1.7; }
-.ongoing-grid p + p { margin-top: 12px; }
-.ongoing-flow { display: flex; flex-wrap: wrap; gap: 8px; width: 100%; padding-block: 16px; margin-top: 22px; border-block: 1px solid var(--line); color: var(--green); font-family: var(--mono); font-size: 13px; }
-.ongoing-flow > span { display: inline-flex; align-items: center; gap: 8px; }
-.ongoing-flow > span + span::before { content: "→"; color: var(--muted); }
-.ongoing-grid .tag-list { margin-block: 22px; }
-.ongoing-grid .text-link { margin-top: auto; }
+.skillforge-art { background: #d3dfcc; color: #34502f; }
+.pafr-art { background: #d2dbe2; color: #34495a; }
+html[data-theme="dark"] .skillforge-art { background: #22301f; color: #c9dcbf; }
+html[data-theme="dark"] .pafr-art { background: #1f2a33; color: #c3d3e0; }
 
 /* About */
 .about-section { background: var(--sage); border-block: 1px solid var(--line); }
@@ -261,7 +251,7 @@ html[data-theme="dark"] .fabric-art { background: #2f2b21; color: #e5d6b4; }
 .education-meta { margin-top: auto; padding-top: 20px; color: var(--green); font-size: 14px; }
 
 /* Experience */
-.work-section + .ongoing-section, .education-section + .experience-section { padding-top: 0; }
+.education-section + .experience-section { padding-top: 0; }
 .experience-section { display: grid; grid-template-columns: 1fr 1.2fr; gap: 96px; }
 .experience-intro > p:not(.eyebrow) { max-width: 400px; margin-block: 20px 24px; color: var(--muted); font-size: 16px; line-height: 1.7; }
 .experience-item { padding-block: 24px; border-bottom: 1px solid var(--line); }
@@ -355,7 +345,6 @@ html[data-theme="dark"] .fabric-art { background: #2f2b21; color: #e5d6b4; }
   .about-grid, .experience-section, .contact-inner { gap: 56px; }
   .project-content { padding: 32px; }
   .project-art, .project-media { padding: 24px; }
-  .research-feature, .skillforge-feature { padding: 28px; }
   .site-nav > a { padding-inline: 9px; }
   .contact-form { padding: 28px; }
   .form-row { grid-template-columns: 1fr; gap: 0; }
@@ -379,7 +368,7 @@ html[data-theme="dark"] .fabric-art { background: #2f2b21; color: #e5d6b4; }
   .section-space { padding-block: 88px; }
   .section-heading { flex-direction: column; align-items: flex-start; gap: 16px; }
   .project-card { grid-template-columns: 1fr; }
-  .ongoing-grid, .about-grid, .experience-section, .contact-inner { grid-template-columns: 1fr; }
+  .about-grid, .experience-section, .contact-inner { grid-template-columns: 1fr; }
   .education-grid { grid-template-columns: 1fr 1fr; }
   .education-card:first-child { grid-column: 1 / -1; }
   .form-row { grid-template-columns: 1fr 1fr; gap: 16px; }
@@ -399,7 +388,7 @@ html[data-theme="dark"] .fabric-art { background: #2f2b21; color: #e5d6b4; }
   .focus-strip { grid-template-columns: 1fr; gap: 18px; }
   .section-space { padding-block: 72px; }
   .section-heading { margin-bottom: 32px; }
-  .project-content, .research-feature, .skillforge-feature { padding: 24px; }
+  .project-content { padding: 24px; }
   .project-art, .project-media { padding: 20px; }
   .project-content h3 { font-size: 26px; }
   .education-grid { grid-template-columns: 1fr; }
