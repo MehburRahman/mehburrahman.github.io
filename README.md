@@ -1,6 +1,6 @@
 # Mehbur Rahman's Portfolio
 
-My personal portfolio featuring selected projects, ongoing research, and experience.
+My personal portfolio featuring my projects, research, and experience.
 
 [Visit the portfolio](https://mehburrahman.github.io/)
 

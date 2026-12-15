@@ -188,3 +188,24 @@ if ('IntersectionObserver' in window && navigation) {
   }, { rootMargin: '-15% 0px -50% 0px', threshold: 0 });
   document.querySelectorAll('main section[id]').forEach(section => observer.observe(section));
 }
+
+// Fade sections in once as they scroll into view. Skipped when the visitor prefers reduced motion.
+if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const revealTargets = document.querySelectorAll('.section-heading, .project-card, .about-story, .toolbox, .education-card, .experience-intro, .experience-item, .contact-info, .contact-form');
+  const revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-visible');
+      revealObserver.unobserve(entry.target);
+    });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+  revealTargets.forEach(element => {
+    // Cards side by side in the same row appear one after the other.
+    const siblings = [...element.parentElement.children].filter(child => child.matches('.project-card:not(.is-featured), .education-card, .experience-item'));
+    const position = siblings.indexOf(element);
+    if (position > 0 && element.matches('.project-card')) element.style.setProperty('--reveal-delay', `${(position % 2) * 0.08}s`);
+    else if (position > 0) element.style.setProperty('--reveal-delay', `${Math.min(position, 3) * 0.06}s`);
+    element.classList.add('reveal');
+    revealObserver.observe(element);
+  });
+}
